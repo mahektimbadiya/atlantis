@@ -1,0 +1,57 @@
+@import '../../scss/main.scss' as ;
+@import '../../scss/theam/theam.scss' as;
+@import '../../scss/typography/typography.scss' as;
+
+.Header-Container{
+    background-color: var(--background-color-blue);
+}
+
+.Header-Upper{
+    padding: 13px 30px;
+    display: flex;
+    justify-content: space-between;
+    // border-bottom: 1px solid ;
+
+    img{
+        max-width: 142px;
+    }
+    .Header-Left{
+        display: flex;
+        align-items: center;
+    }
+    button{
+        border: none;
+        background: transparent;
+        color: white;
+        font-size: 12px;
+        font-family: "Montserrat", sans-serif;
+    }
+}
+.Header-Down{
+    display: flex;
+    justify-content: center;
+
+    p{
+        font-size: 13px;
+        margin: 0 28px;
+        padding: 14px 0;
+        font-family: "Montserrat", sans-serif;
+        color: white;
+        letter-spacing: 2px;
+        font-weight: 400px;
+    }
+}
+
+@media(max-width: 1024px){
+
+    .Header-Upper{
+
+        img{
+            max-width: 106PX;
+        }
+    }
+
+    .Header-Down{
+        display: none;
+    }
+}

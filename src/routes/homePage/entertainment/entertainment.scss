@@ -1,0 +1,78 @@
+@use '../../../scss/main.scss' as *;
+@use '../../../scss/theam/theam.scss' as *;
+@use '../../../scss/typography/typography.scss' as *;
+
+.Entertainment{
+    padding: 60px 120px;
+
+    .Entertainment-Inside{
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        max-width: 1200px;
+
+        .Entertainment-Img{
+            max-width:675px;
+            img{
+                max-width: 100%;
+                min-height: 100%;
+            }
+        }
+        .Entertainment-Text{
+            border-top: 1px solid #0057b7;
+            border-bottom: 1px solid #0057b7;
+            padding: 30px;
+            text-align: center;
+            max-width: 247px;
+
+            h2{
+                @include heading2-32;
+                color: var(--font-color-blue);
+            }
+            span{
+                border: 1px solid #0057b7;
+                width: 120px;
+                margin: 20px auto;
+                display: block 
+            }
+            p{
+                @include text-15;
+                margin: 0 0 20px;
+            }
+            button{
+                @include btn;
+            }
+        }
+    }
+}
+
+@media(max-width: 576px){
+    .Entertainment{
+        padding: 20px;
+
+        .Entertainment-Inside{
+            display: flex;
+            flex-direction: column;
+
+            .Entertainment-Img{
+                width: 100%;
+            }
+
+            .Entertainment-Text{
+                border: none;
+                display: flex;
+                flex-direction: column;
+                text-align: center;
+                max-width: 100%;
+
+                .Entertainment-button{
+                    text-align: center
+                }
+
+                h2{
+                    @include heading2-27;
+                }
+            }
+        }
+    }
+}

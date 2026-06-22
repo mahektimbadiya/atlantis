@@ -1,0 +1,59 @@
+@use '../../../scss/main.scss' as *;
+@use '../../../scss/theam/theam.scss' as *;
+@use '../../../scss/typography/typography.scss' as *;
+
+.Options{
+    padding: 60px 0;
+
+    .Options-Text{
+        text-align: center;
+
+        h2{
+            margin: 0 auto 10px;
+            @include heading2-32;
+        }
+        span{
+            width: 120px;
+            border: 1px solid #0057b7;
+            margin: 20px auto;
+            display: block;
+        }
+        p{
+            @include text-15;
+            max-width: 700px;
+            margin: 0 auto 10px;
+        }
+        button{
+            @include btn;
+            margin: 20px 0;
+        }
+    }
+
+    .Options-Img{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+        gap: 24px;
+        
+        img{
+            max-width: 100%;
+        }
+    }
+    
+}
+
+@media(max-width:1024px){
+
+    .Options-Img{
+        padding: 0 60px;
+    }
+}
+
+@media(max-width:576px){
+
+    .Options-Img{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        // padding: 0 20px;
+    }
+}

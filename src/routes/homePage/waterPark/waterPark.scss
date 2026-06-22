@@ -1,0 +1,103 @@
+@use '../../../scss/main.scss' as * ;
+@use '../../../scss/theam/theam.scss' as * ;
+@use '../../../scss/typography/typography.scss' as * ;
+
+.Water-Park{
+    padding: 60px 120px;
+
+    .Water-Park-Inside{
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        max-width: 1200px;
+
+        .Water-Park-Text{
+            border-top: 1px solid #0057b7;
+            border-bottom: 1px solid #0057b7;
+            padding: 30px;
+            text-align: center;
+            max-width: 247px;
+
+            h2{
+                @include heading2-32;
+                color: var(--font-color-blue);
+            }
+            span{
+                border: 1px solid #0057b7;
+                width: 120px;
+                margin: 20px auto;
+                display: block 
+            }
+            p{
+                @include text-15;
+                margin: 0 0 20px;
+            }
+            button{
+                @include btn;
+            }
+        }
+
+        .Water-Park-img{
+            max-width: 675px;
+            img{
+                max-width: 100%;
+                min-height: 100%;
+            }
+        }
+        
+    }
+}
+
+@media(max-width:1024px){
+
+    .Water-Park{
+        padding: 60px;
+
+
+        .Water-Park-Inside{
+            margin: 0 auto;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            max-width: 1200px;
+            gap: 40px;
+
+            .Water-Park-Text{
+                max-width: 271px;
+            }
+        }
+    }
+}
+
+@media(max-width:576px){
+
+    .Water-Park{
+        padding: 20px;
+
+        .Water-Park-Inside{
+            display: flex;
+            flex-direction: column;
+
+            .Water-Park-Text{
+                border: none;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                text-align: center;
+                max-width: 100%;
+
+                .WaterPark-button{
+                    text-align: center
+                }
+
+                h2{
+                    @include heading2-27;
+                }
+            }
+
+            .Water-Park-img{
+                width: 100%;
+            }
+        }
+    }
+}

@@ -1,0 +1,36 @@
+@import '../../../scss/main.scss' as  ;
+@import '../../../scss/theam/theam.scss' as  ;
+@import '../../../scss/typography/typography.scss' as  ;
+
+.Hero-Section{
+    background-image: url(../../../assets/images/ExteriorOverviewDaytime.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+
+    .Hero-Section-Text{
+        padding: 83px;
+
+        h2{
+            color: var(--font-color-white);
+            max-width: 430px;
+            font-size: 45px;
+            line-height: 55px;
+            font-weight: 400;
+        }
+    }
+}
+
+
+@media(max-width:576px){
+
+    .Hero-Section-Text{
+        display: none;
+
+        h2{
+            display: none;
+        }
+    }
+}

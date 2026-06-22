@@ -1,0 +1,114 @@
+@use '../../../scss/main.scss' as * ;
+@use '../../../scss/theam/theam.scss' as * ;
+@use '../../../scss/typography/typography.scss' as * ;
+
+
+h2,h4{
+    padding: 0px;
+    margin: 0px;
+}
+
+.container{
+    max-width: 1264px;
+    margin: 0 auto;
+}
+.Resorts{
+    padding: 60px 0;
+
+    .Resorts-Inside{
+        padding: 0 30px;
+
+        .Resorts-One{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+
+            h2{
+                @include heading2-32;
+                color: var(--font-color-blue);
+                margin: 0 auto;
+            }
+            span{
+                width: 120px;
+                margin: 20px auto;
+                border: 1px solid #0057b7;
+            }
+            p{
+                @include text-15;
+                max-width: 600px;
+                margin: 0 auto;
+                text-align: center;
+            }
+        }
+
+        .Resorts-Two{
+
+            .Resorts-Cards{
+
+                display: flex;
+                justify-content: space-between;
+                // display: grid;
+                // grid-template-columns: repeat(2, 1fr);
+                // gap: 50px;
+
+                .Resorts-Card-Inside{
+                    max-width: 550px;
+                    padding: 0 10px;
+                    margin-bottom: 26px;
+
+                    img{
+                        width: 100%; 
+                        
+                    }
+
+                    .Resorts-Text{
+                        padding: 10px 50px 0 0;
+
+                        h4{
+                            @include heading4-22;
+                            color: var(--font-color-blue);
+                            margin: 5px 0 10px ;
+                        }
+                        p{
+                            @include text-15;
+                            margin: 0 0 10px;
+                        }
+                        button{
+                            @include btn;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media(max-width:576px){
+    .Resorts{
+
+        .Resorts-Inside{
+            padding: 0 20px;
+
+            .Resorts-One{
+
+                h2{
+                    // @include heading2-27;
+                    // margin: 0 auto;
+                    font-size: 27px;
+                }
+            }
+
+            .Resorts-Two{
+
+                .Resorts-Cards{
+                    display: flex;
+                    flex-direction: column;
+                    padding: 0 5px;
+                }
+                
+            }
+        }
+    }
+}

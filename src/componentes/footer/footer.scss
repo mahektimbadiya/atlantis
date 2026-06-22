@@ -1,0 +1,106 @@
+@use '../../scss/theam/theam.scss' as *;
+@use '../../scss/typography/typography.scss' as *;
+@use '../../scss/main.scss' as *;
+
+
+p,h1, h2, h3, h4, h5, h6{
+    padding: 0px;
+    margin: 0px;
+}
+
+footer{
+    background-color: var(--background-color-blue);
+.footerWrapper{
+    padding: 0 30px;
+    max-width: 1264px;
+    margin: 0 auto;
+    padding: 0 auto;
+
+    .footertop{
+        padding: 37px 0 21px;
+        display: flex;
+        border-bottom: 1px solid #fff;
+        .footerimage{
+            // width: 216px;
+            margin: 0 97px 0 0;
+            img{
+                max-width: 150px;
+            }
+        }
+        .footercontent{
+            display: flex;
+            padding: 0 0 28px;
+            .content{
+                min-width: 190px;
+                h3{
+                    @include footer-heading-3;
+                    color: white
+                }
+                .firstp{
+                    @include footer-text;
+                    padding: 10px 0 0;
+                }
+                p{
+                    @include footer-text;
+                    padding: 3px 0 0;
+                }
+            }
+        }
+    }
+    .footerbottom{
+        padding: 14px 0;
+        .copyright{
+            display: flex;
+            justify-content:end;
+            p{
+                font-size: 12px;
+                color: white;
+                padding: 17px 0 0;
+                margin: 0px;
+            }
+        }
+    }
+}
+}
+@media (max-width:1024px) {
+    
+}
+@media (max-width:576px) {
+    
+    .footerWrapper{
+
+        .footertop{
+            display: flex;
+            flex-direction: column;
+
+            .footerimage{
+                padding: 26px 0 21px 0;
+                margin: 0px 0 0 0;
+                text-align: center;
+            }
+
+            .footercontent{
+                display: flex;
+                flex-direction: column;
+                border-top: 1px solid #3379c5;
+                padding: 0px;
+            }
+            .content{
+                border-bottom: 1px solid #3379c5;
+
+                p{
+                    display: none;
+                }
+                h3{
+                    padding: 19px 0;
+                }
+            }
+        }
+        
+        .footerbottom{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+}
